@@ -172,14 +172,12 @@ Python instead of Node? Swap the launcher for the PyPI package, which `uvx` runs
 <details>
 <summary><b>Codex CLI</b></summary>
 
-`~/.codex/config.toml`:
+`~/.codex/config.toml`. Codex reads the key from the `HASDATA_API_KEY` environment variable:
 
 ```toml
 [mcp_servers.duckduckgo]
 url = "https://mcp.hasdata.com/mcp?apis=duckduckgo"
-
-[mcp_servers.duckduckgo.headers]
-"x-api-key" = "HASDATA_API_KEY"
+env_http_headers = { "x-api-key" = "HASDATA_API_KEY" }
 ```
 
 </details>
